@@ -1,0 +1,1 @@
+# sting-using-pointer-in-c
