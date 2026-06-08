@@ -1,3 +1,4 @@
+
 #include<stdio.h>
 
 int my_strlen(char *str)
@@ -11,4 +12,9 @@ int my_strlen(char *str)
     }
 
     return len;
+}
+
+int main()
+{
+    printf("%d", my_strlen("harsha"));
 }
